@@ -7,7 +7,7 @@ src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:1c1f4a,
 </h1>
 
 <h3 align="center" style="margin-top:0; margin-bottom:10px;">
-  Data Engineer • Data Analyst • Data Systems & Architecture
+  Data Engineer
 </h3>
 
 
